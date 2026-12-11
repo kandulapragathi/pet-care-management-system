@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+uploads/pets/
+ai_service/received_images/
+
+test_email.php
+test_payment_email.php
+
+.vscode/
